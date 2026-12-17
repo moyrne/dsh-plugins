@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "@moyrn/dsh-llm-session-header",
+    "description": "Adds the current session ID as an HTTP header before each pi-ai model request. Sends x-session-id by default; set `header` to change the global header name (or `false` to disable it globally), and use `providers` to set a custom header name or `false` per provider route. Applies only to pi-ai inference calls that carry a session ID and never overrides Harness User-Agent attribution."
+  }
+}

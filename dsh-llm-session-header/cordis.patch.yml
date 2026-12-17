@@ -1,0 +1,6 @@
+- insert:
+    - id: llm-session-header
+      name: '@moyrn/dsh-llm-session-header'
+      config:
+        header: x-session-id
+        providers: {}

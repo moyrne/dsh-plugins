@@ -1,0 +1,57 @@
+{
+  "name": "@moyrn/dsh-llm-session-header",
+  "version": "0.1.0",
+  "description": "Inject the current session ID as a customizable HTTP header on pi-ai model requests, with per-provider overrides.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "llm",
+    "session",
+    "http-headers"
+  ],
+  "homepage": "https://github.com/moyrne/dsh-plugins/tree/main/dsh-llm-session-header#readme",
+  "bugs": {
+    "url": "https://github.com/moyrne/dsh-plugins/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moyrne/dsh-plugins.git",
+    "directory": "dsh-llm-session-header"
+  },
+  "author": "moyrn <moyrn@qq.com>",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --import ./test/dsh-loader.js --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.20.1"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
